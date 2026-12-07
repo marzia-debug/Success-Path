@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3f">
+  <meta name="description" content="Success Path — مسیر موفقیت؛ بورسیه‌ها، دوره‌های آموزشی، کارآموزی و فرصت‌های بین‌المللی.">
+  <meta property="og:site_name" content="Success Path | مسیر موفقیت">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Success Path | مسیر موفقیت">
+  <meta property="og:description" content="فرصت‌ها را پیدا کن، شرایط را بخوان و از منبع رسمی درخواست بده.">
+  <title>Success Path | مسیر موفقیت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="Success Path خانه">
+        <span class="brand-mark">S<span>↗</span></span>
+        <span><b>SUCCESS PATH</b><small>مسیر موفقیت</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+      <nav id="mainNav">
+        <a href="#home">خانه</a><a href="#opportunities">فرصت‌ها</a><a href="#about">درباره ما</a>
+        <a href="#contact">تماس</a>
+        <button class="nav-admin" id="adminOpen">مدیریت سایت</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> فرصت‌های تازه، آینده‌های روشن</span>
+          <h1>قدم بعدی موفقیتت<br><em>از همین‌جا شروع می‌شود.</em></h1>
+          <p>بورسیه‌ها، برنامه‌های آموزشی و فرصت‌های کارآموزی را پیدا کن؛ با آگاهی تصمیم بگیر و برای آینده‌ات قدم بردار.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#opportunities">دیدن فرصت‌ها <span>←</span></a><a class="btn btn-ghost" href="#about">درباره مسیر موفقیت</a></div>
+          <div class="hero-note"><span class="note-icon">✦</span> اطلاعات هر فرصت را پیش از درخواست از منبع رسمی بررسی کن.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="glass-card main-card"><div class="card-top"><span>YOUR NEXT CHAPTER</span><span class="spark">✦</span></div><div class="path-icon">↗</div><h3>Explore.<br>Learn.<br><strong>Achieve.</strong></h3><div class="progress-line"><span></span></div><small>هر قدم، یک فرصت تازه</small></div>
+          <div class="float-tag tag-a">🎓 بورسیه تحصیلی</div><div class="float-tag tag-b">💻 مهارت‌های آینده</div>
+          <div class="tiny-star star-a">✦</div><div class="tiny-star star-b">✧</div>
+        </div>
+      </div>
+      <div class="hero-bottom"></div>
+    </section>
+
+    <section class="stats container">
+      <div><b>فرصت‌های معتبر</b><span>با لینک منبع اصلی</span></div><div><b>دسترسی آسان</b><span>جست‌وجو و دسته‌بندی</span></div><div><b>همراه مسیر تو</b><span>از آگاهی تا اقدام</span></div>
+    </section>
+
+    <section class="section opportunities" id="opportunities">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow dark">فرصت‌های تازه</span><h2>فرصتی که دنبالش هستی</h2><p>فرصت‌ها را جست‌وجو کن و جزئیات هرکدام را بخوان.</p></div><span class="results-count" id="resultsCount"></span></div>
+        <div class="filters">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="نام بورسیه، رشته یا کلمه کلیدی..."></label>
+          <select id="categoryFilter" aria-label="دسته‌بندی"><option value="all">همه دسته‌ها</option><option value="بورسیه">بورسیه</option><option value="آموزشی">برنامه آموزشی</option><option value="کارآموزی">کارآموزی</option></select>
+          <select id="levelFilter" aria-label="نوع فرصت"><option value="all">همه فرصت‌ها</option><option value="آنلاین">آنلاین</option><option value="حضوری">حضوری</option></select>
+        </div>
+        <div class="ad-slot" id="topAd" hidden aria-label="تبلیغ"><span>تبلیغ</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+        <div class="opportunity-grid" id="opportunityGrid">
+          <div class="loading">در حال بارگذاری فرصت‌ها...</div>
+        </div>
+        <div class="ad-slot" id="bottomAd" hidden aria-label="تبلیغ"><span>تبلیغ</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+        <p class="empty-state" id="emptyState" hidden>فرصتی با این مشخصات پیدا نشد. عبارت دیگری را جست‌وجو کن.</p>
+      </div>
+    </section>
+
+    <section class="trust-band" id="about"><div class="container trust-grid"><div class="trust-symbol">✦</div><div><span class="eyebrow">درباره SUCCESS PATH</span><h2>اطلاعات روشن برای تصمیم‌های بهتر</h2><p>مسیر موفقیت یک صفحه برای معرفی فرصت‌های تحصیلی، بورسیه‌ها و برنامه‌های مهارتی است. ما تلاش می‌کنیم اطلاعات را ساده و منظم ارائه کنیم و لینک منبع اصلی را در اختیار تو بگذاریم.</p></div><div class="trust-points"><span>✓ لینک منبع رسمی</span><span>✓ توضیحات قابل فهم</span><span>✓ اشتراک‌گذاری آسان</span></div></div></section>
+  </main>
+
+  <footer id="contact"><div class="container footer-grid"><div class="brand footer-brand"><span class="brand-mark">S<span>↗</span></span><span><b>SUCCESS PATH</b><small>مسیر موفقیت</small></span></div><div><b>ارتباط با مسیر موفقیت</b><span>برای پیشنهاد فرصت یا گزارش اشتباه، از راه ارتباطی رسمی که بعداً در این بخش اضافه می‌شود استفاده کنید.</span></div><div><b>یادآوری</b><span>پیش از ارسال درخواست، شرایط و مهلت را در وب‌سایت رسمی بررسی کن.</span></div></div><div class="container copyright">© <span id="year"></span> Success Path. All rights reserved.</div></footer>
+
+  <div class="modal-backdrop" id="detailModal" hidden><article class="modal detail-modal"><button class="close-modal" data-close="detailModal" aria-label="بستن">×</button><div id="detailContent"></div></article></div>
+  <div class="modal-backdrop" id="adminModal" hidden><section class="modal admin-modal"><button class="close-modal" data-close="adminModal" aria-label="بستن">×</button><div id="adminLoginView"><span class="eyebrow dark">پنل خصوصی</span><h2>مدیریت مسیر موفقیت</h2><p class="muted">این بخش فقط برای حساب مدیر تأییدشده فعال است.</p><label>ایمیل مدیر<input id="adminEmail" type="email" value="" autocomplete="username"></label><label>رمز عبور<input id="adminPassword" type="password" autocomplete="current-password" placeholder="رمز عبور حساب مدیر"></label><button class="btn btn-primary full" id="loginBtn">ورود امن</button><p class="form-message" id="loginMessage"></p></div>
+    <div id="adminDashboard" hidden><div class="admin-head"><div><span class="eyebrow dark">پنل مدیر</span><h2>مدیریت فرصت‌ها</h2></div><button class="text-button" id="logoutBtn">خروج</button></div>
+      <form id="opportunityForm">
+        <input type="hidden" id="editId">
+        <div class="form-grid">
+          <label>عنوان فرصت *<input id="fTitle" required maxlength="140" placeholder="عنوان بورسیه یا برنامه"></label>
+          <label>نام برگزارکننده<input id="fOrg" maxlength="100" placeholder="نام مؤسسه"></label>
+          <label>دسته‌بندی<select id="fCategory"><option>بورسیه</option><option>آموزشی</option><option>کارآموزی</option></select></label>
+          <label>شیوه برگزاری<select id="fMode"><option>آنلاین</option><option>حضوری</option></select></label>
+          <label>مهلت درخواست<input id="fDeadline" placeholder="مثلاً ۲۶ فبروری ۲۰۲۷"></label>
+          <label>کشور / محل<input id="fCountry" placeholder="مثلاً آنلاین / بین‌المللی"></label>
+          <label>هزینه درخواست<select id="fFee"><option value="نامشخص">نامشخص</option><option value="رایگان">رایگان</option><option value="پولی">پولی</option></select></label>
+          <label>نوع تمویل<select id="fFunding"><option value="نامشخص">نامشخص</option><option value="کاملاً تمویل‌شده">کاملاً تمویل‌شده</option><option value="نیمه‌تمویل‌شده">نیمه‌تمویل‌شده</option><option value="بدون تمویل">بدون تمویل</option></select></label>
+          <label>آغاز برنامه<input id="fStart" placeholder="مثلاً اپریل ۲۰۲۷"></label>
+          <label class="wide">خلاصه فرصت *<textarea id="fSummary" required rows="3" maxlength="500"></textarea></label>
+          <label>شرایط واجد شرایط بودن<textarea id="fEligibility" rows="4" placeholder="چه کسانی می‌توانند درخواست بدهند؟"></textarea></label>
+          <label>مدارک مورد نیاز<textarea id="fDocuments" rows="4" placeholder="مدارک لازم برای درخواست"></textarea></label>
+          <label class="wide">مزایا<textarea id="fBenefits" rows="3" placeholder="مزایا و حمایت‌های برنامه"></textarea></label>
+          <label class="wide">جزئیات کامل<textarea id="fDetails" rows="7" placeholder="توضیحات کامل، رشته‌ها و مراحل درخواست..."></textarea></label>
+          <label>لینک درخواست رسمی *<input id="fOfficial" type="url" required placeholder="https://..."></label>
+          <label>لینک منبع دوم<input id="fSecondary" type="url" placeholder="https://..."></label>
+          <label class="wide">لینک تصویر (اختیاری)<input id="fImage" type="url" placeholder="https://..."></label>
+        </div>
+        <div class="form-actions"><button class="btn btn-primary" type="submit" id="saveBtn">انتشار فرصت</button><button class="btn btn-light" type="button" id="cancelEdit" hidden>لغو ویرایش</button></div><p class="form-message" id="formMessage"></p>
+      </form><hr><h3>فرصت‌های منتشرشده</h3><div id="adminList" class="admin-list"></div>
+    </div>
+  </section></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
